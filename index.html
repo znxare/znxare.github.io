@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amit · Builder of web apps, TV apps & interactive experiences</title>
+  <meta name="description" content="Amit (znxare) builds web apps, Android TV apps and interactive 3D experiences, from QR-driven golf tours to a 560 KB TV player.">
+  <meta property="og:title" content="Amit · znxare">
+  <meta property="og:description" content="Web apps, Android TV apps and interactive 3D experiences.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://znxare.github.io/">
+  <meta name="theme-color" content="#0d0c0a">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%230d0c0a'/><text x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='40' font-style='italic' fill='%23f2b544'>a</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Home"><span class="brand-mark">a</span> znxare</a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact" class="nav-cta">Say hello</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow reveal"><span class="dot"></span> Building in public · India</p>
+      <h1 class="reveal">
+        Hi, I'm Amit.<br>
+        I build things<br>
+        <em>people actually use.</em>
+      </h1>
+      <p class="lede reveal">
+        Web apps, Android TV apps and interactive 3D: from a QR-code tour that golfers open
+        mid-round, to a <strong>560&nbsp;KB</strong> TV player with 94 free live channels.
+        I like small, fast, well-crafted software that solves one real problem.
+      </p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary" href="#work">See my work <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="https://github.com/znxare" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/znxare/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+
+      <dl class="stats reveal">
+        <div><dt>94</dt><dd>live channels in Free TV India</dd></div>
+        <div><dt>560 KB</dt><dd>entire Android TV app</dd></div>
+        <div><dt>18</dt><dd>holes in the golf-cart guide</dd></div>
+        <div><dt>3D</dt><dd>walkable home model in the browser</dd></div>
+      </dl>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>TypeScript</span><span>✦</span><span>React</span><span>✦</span><span>Android TV</span><span>✦</span><span>Kotlin</span><span>✦</span><span>WebGL / 3D</span><span>✦</span><span>Supabase</span><span>✦</span><span>PWA</span><span>✦</span><span>AI automation</span><span>✦</span>
+        <span>TypeScript</span><span>✦</span><span>React</span><span>✦</span><span>Android TV</span><span>✦</span><span>Kotlin</span><span>✦</span><span>WebGL / 3D</span><span>✦</span><span>Supabase</span><span>✦</span><span>PWA</span><span>✦</span><span>AI automation</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- WORK -->
+    <section id="work" class="section">
+      <div class="section-head">
+        <p class="kicker">01 · Selected work</p>
+        <h2>Things I've <em>shipped</em></h2>
+      </div>
+
+      <div class="projects">
+        <article class="project project-feature reveal">
+          <div class="project-art art-tv" aria-hidden="true">
+            <div class="tv">
+              <div class="tv-screen"><span class="tv-ch">CH 07</span><span class="tv-live">● LIVE</span></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="tags"><span>Java</span><span>Android TV</span><span>ExoPlayer</span></p>
+            <h3>Free TV India</h3>
+            <p>A free, legal IPTV player that turns any Android TV, Fire TV or projector into an old-school television. 94 official free channels, ▲▼ to surf, no login, no ads, and a channel list that updates itself.</p>
+            <div class="links">
+              <a href="https://github.com/znxare/free-tv-channels/releases/latest" target="_blank" rel="noopener">Download APK ↗</a>
+              <a href="https://github.com/znxare/free-tv-channels" target="_blank" rel="noopener">Source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-art art-golf" aria-hidden="true">
+            <svg viewBox="0 0 200 120"><path d="M0 95 Q50 70 100 88 T200 80 V120 H0Z" fill="#1f3b2c"/><path d="M0 105 Q60 88 120 100 T200 96 V120 H0Z" fill="#2b5a3f"/><line x1="140" y1="40" x2="140" y2="90" stroke="#f2ede4" stroke-width="2"/><path d="M140 40 L162 47 L140 54Z" fill="#f2b544"/><ellipse cx="140" cy="91" rx="7" ry="2.5" fill="#0d0c0a"/><circle class="ball" cx="40" cy="92" r="4" fill="#fff"/></svg>
+          </div>
+          <div class="project-body">
+            <p class="tags"><span>JavaScript</span><span>QR</span><span>Storytelling</span></p>
+            <h3>Zion Hills · QR Tour</h3>
+            <p>A scroll-driven story that visitors open by scanning a QR code in their golf cart: sink a putt to enter, a hole-by-hole guide and a 3-tap day planner.</p>
+            <div class="links">
+              <a href="https://znxare.github.io/zion-hills-tour/" target="_blank" rel="noopener">Live site ↗</a>
+              <a href="https://github.com/znxare/zion-hills-tour" target="_blank" rel="noopener">Source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-art art-house" aria-hidden="true">
+            <svg viewBox="0 0 200 120"><g fill="none" stroke="#f2b544" stroke-width="1.4"><path d="M50 95 L100 70 L150 95 L100 120Z"/><path d="M50 95 V55 L100 30 L150 55 V95"/><path d="M100 30 V70"/><path d="M50 55 L100 80 L150 55"/><path d="M100 80 V120" opacity=".5"/><path d="M75 67 V82 M125 67 V82" opacity=".6"/></g></svg>
+          </div>
+          <div class="project-body">
+            <p class="tags"><span>JavaScript</span><span>WebGL</span><span>3D</span></p>
+            <h3>Kundan Home · 3D</h3>
+            <p>An interactive 3D model of a family home you can walk through in the browser, with sunlight by season and time of day, X-ray walls and an in-browser wall editor.</p>
+            <div class="links">
+              <a href="https://znxare.github.io/kundan-home-design/" target="_blank" rel="noopener">Walk through ↗</a>
+              <a href="https://github.com/znxare/kundan-home-design" target="_blank" rel="noopener">Source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-art art-app" aria-hidden="true">
+            <div class="phone"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <div class="project-body">
+            <p class="tags"><span>HTML/CSS/JS</span><span>PWA</span></p>
+            <h3>Zion Hills · Members App</h3>
+            <p>An installable mobile web app for a golf community: live air quality, tee times, stargazing, dining, concierge and an interactive master plan. No build step.</p>
+            <div class="links">
+              <a href="https://znxare.github.io/Design-of-qr/" target="_blank" rel="noopener">Open app ↗</a>
+              <a href="https://github.com/znxare/Design-of-qr" target="_blank" rel="noopener">Source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-art art-data" aria-hidden="true">
+            <div class="bars"><i style="--h:40%"></i><i style="--h:70%"></i><i style="--h:55%"></i><i style="--h:90%"></i><i style="--h:65%"></i><i style="--h:80%"></i></div>
+          </div>
+          <div class="project-body">
+            <p class="tags"><span>TypeScript</span><span>React</span><span>Supabase</span></p>
+            <h3>IPI Golf Intelligence</h3>
+            <p>A React + TypeScript dashboard built on Supabase, bringing golf operations data into one place. Work in progress.</p>
+            <div class="links">
+              <a href="https://znxare.github.io/ipi-golf-intelligence/" target="_blank" rel="noopener">Preview ↗</a>
+              <a href="https://github.com/znxare/ipi-golf-intelligence" target="_blank" rel="noopener">Source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-art art-remote" aria-hidden="true">
+            <div class="remote"><b></b><span class="pad"></span><i></i><i></i><i></i></div>
+          </div>
+          <div class="project-body">
+            <p class="tags"><span>Kotlin</span><span>Android</span></p>
+            <h3>Smart Remote</h3>
+            <p>A native Android remote-control app written in Kotlin: the phone-side companion to my TV experiments.</p>
+            <div class="links">
+              <a href="https://github.com/znxare/smart-remote" target="_blank" rel="noopener">Source ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="more reveal">Plus client work on Vercel, internal tools and AI media automation that live in private repos. <a href="https://github.com/znxare?tab=repositories" target="_blank" rel="noopener">Browse all repositories →</a></p>
+    </section>
+
+    <!-- STACK -->
+    <section id="stack" class="section">
+      <div class="section-head">
+        <p class="kicker">02 · Toolbox</p>
+        <h2>What I <em>build with</em></h2>
+      </div>
+      <div class="stack">
+        <div class="stack-col reveal">
+          <h3>Web</h3>
+          <ul><li>TypeScript &amp; JavaScript</li><li>React + Vite</li><li>HTML, CSS, PWAs</li><li>WebGL / 3D in the browser</li></ul>
+        </div>
+        <div class="stack-col reveal">
+          <h3>Mobile &amp; TV</h3>
+          <ul><li>Kotlin &amp; Java</li><li>Android TV / Fire TV</li><li>ExoPlayer, HLS streaming</li><li>Lean, tiny APKs</li></ul>
+        </div>
+        <div class="stack-col reveal">
+          <h3>Backend &amp; data</h3>
+          <ul><li>Supabase &amp; Postgres (Neon)</li><li>Google Apps Script</li><li>REST APIs &amp; webhooks</li><li>Dashboards &amp; CRMs</li></ul>
+        </div>
+        <div class="stack-col reveal">
+          <h3>Ship &amp; automate</h3>
+          <ul><li>Vercel &amp; GitHub Pages</li><li>GitHub Actions</li><li>AI-assisted workflows</li><li>Claude Code</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact reveal">
+      <p class="kicker">03 · Contact</p>
+      <h2>Have an idea worth <em>building?</em></h2>
+      <p class="lede">I'm open to interesting projects, collaborations and conversations. The quickest way to reach me is LinkedIn.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/znxare/" target="_blank" rel="noopener">Message me on LinkedIn <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="https://github.com/znxare" target="_blank" rel="noopener">Follow on GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year">2026</span> Amit · znxare</span>
+    <span class="mono">Hand-built, no framework · hosted on GitHub Pages</span>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el, i) => { el.style.setProperty('--d', (i % 4) * 80 + 'ms'); io.observe(el); });
+  </script>
+</body>
+</html>
